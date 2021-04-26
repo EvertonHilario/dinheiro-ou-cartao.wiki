@@ -24,6 +24,6 @@ docker exec dinheiro-ou-cartao vendor/bin/phpunit tests/Integration/
 docker exec dinheiro-ou-cartao php artisan queue:listen
 
 5 - Criar a Queue no RabbitMk
-![](https://drive.google.com/file/d/1NI4cDm10IHMufPGHAFxbUP0YnZg9_z_z/view?usp=sharing)
+![](file:///home/everton/Imagens/print-rabbitmk.png)
 
 Depois de cadastrada a Queue deve ser setada no .env 
