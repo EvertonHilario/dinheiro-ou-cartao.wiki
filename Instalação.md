@@ -24,5 +24,7 @@ Comando executados no script  installer.sh:
 * docker exec dinheiro-ou-cartao php artisan queue:listen
 
 5 - Criar a Queue no RabbitMk
+
 ![](https://lh6.googleusercontent.com/ZvQDyYoje9k6XkRX81W7dj5ZbNOD7_RDGz_G2IZheYd_nMlUw_Dbcml-H0KkWMe8tsiSUPSKv-qRph0cwwY1=w1848-h979)
+
 Depois de cadastrada a Queue deve ser setada no .env 
