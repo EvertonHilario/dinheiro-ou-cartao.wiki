@@ -4,13 +4,13 @@ https://docs.docker.com/engine/install/
 
 2 - Baixe o projeto na sua máquina
 
-git clone git@github.com:EvertonHilario/dinheiro-ou-cartao.git
+`git clone git@github.com:EvertonHilario/dinheiro-ou-cartao.git`
 
 3 - Renomeie o arquivo .env-example para .env e atribua os valore às variáveis de ambiente
 
 4 - Acesse a pasta docker/ e execute o script installer.sh
 
-sh installer.sh
+`sh installer.sh`
 
 Observação: ao executar este script possivelmente irá dar erro pois um dos comandos executam as migrations porém, não dá tempo do MySql ser inicializado, para resolver isso, basta rodar novamente o script.
 
