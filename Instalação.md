@@ -25,6 +25,6 @@ Comando executados no script  installer.sh:
 
 5 - Criar a Queue no RabbitMk
 
-![](https://camo.githubusercontent.com/ceb500d96f59dd1938b551630834374b4eab9eeac8f3a6c5d5b5e8f9521232e5/68747470733a2f2f6c68362e676f6f676c6575736572636f6e74656e742e636f6d2f5a76514479596f6a65396b36586b525838315737646a355a624e4f44375f5244477a5f4732495a686559645f6e4d6c55775f4462636d6c2d48304b6b574d6538747369535550534b762d715270683063777759313d77313834382d68393739)
+![](https://meu-driver.s3-sa-east-1.amazonaws.com/print-rabbitmk.png)
 
 Depois de cadastrada a Queue deve ser setada no .env 
